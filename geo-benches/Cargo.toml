@@ -142,6 +142,11 @@ path = "src/frechet_distance.rs"
 harness = false
 
 [[bench]]
+name = "hausdorff_distance"
+path = "src/hausdorff_distance.rs"
+harness = false
+
+[[bench]]
 name = "rand_line_crossings"
 path = "src/rand_line_crossings.rs"
 harness = false

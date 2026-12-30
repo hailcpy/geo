@@ -6,6 +6,7 @@
   - <https://github.com/georust/geo/issues/1657>
 - FIX: `triangle_winding_order` uses the robust orientation predicate, so it agrees with `Winding::winding_order`. It used to return `Some(Clockwise)` for some degenerate triangles, such as one with two identical vertices, and could get the winding of a nearly collinear triangle wrong.
   - <https://github.com/georust/geo/issues/1608>
+- `HausdorffDistance` is hundreds of times faster on detailed outlines that lie close together, and about 6 to 10 times faster on large sets of points in random order. It returns the same results, and still compares every pair of coords in the worst case.
 
 ## 0.34.0 - 2026-11.24
 
